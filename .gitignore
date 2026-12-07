@@ -46,8 +46,8 @@ app.*.map.json
 
 # Local configuration and secrets
 local.properties
-.env
-.env.*
 **/key.properties
 **/*.jks
 **/*.keystore
+config.bat
+node_modules
